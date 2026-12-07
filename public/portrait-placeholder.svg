@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 880" role="img" aria-labelledby="title desc">
+  <title id="title">Replaceable portrait placeholder</title>
+  <desc id="desc">OA monogram in a softly colored portrait frame, ready to be replaced with a personal photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e9e8f4"/><stop offset="1" stop-color="#cfe4eb"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#152137" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="720" height="880" fill="url(#bg)"/>
+  <rect width="720" height="880" fill="url(#grid)"/>
+  <circle cx="552" cy="180" r="112" fill="#3159c9" fill-opacity=".15"/>
+  <path d="M74 685c42-145 145-218 286-218s244 73 286 218v195H74z" fill="#152137" fill-opacity=".9"/>
+  <circle cx="360" cy="326" r="142" fill="#fafaf6" fill-opacity=".82"/>
+  <text x="360" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="94" font-weight="700" letter-spacing="-8" fill="#152137">OA</text>
+  <rect x="60" y="60" width="600" height="760" rx="5" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="3"/>
+</svg>

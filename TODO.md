@@ -1,0 +1,8 @@
+# TODO
+
+- [x] Build the responsive long-form portfolio in React JSX and Tailwind CSS — “i want to build a standard and professional portfolio using react jsx and tailwind css to build my portfolio which can be presented worldwide for work”; “make it responsive”; “make each page long for scrolling also”.
+- [x] Present the owner's name, professional roles, profile picture area, and skill groups — “MY name is Ogunbanjo OLadayo Ayomide A fullstack engineer and a Project writer,, graphics designer React jsx Tailwind typescript Node js Express, NExt js for backend any many more”; “a place where my picture can stay”; “i dont want to see all this skills loading lines there at all”.
+- [x] Provide clear multi-link pages/sections for Home, About, Work, FAQ, and Contact, with FAQ questions and responses — “consisting of multi link Home About contact and all likewise has FAQ for questions and response”; “a long landing page with some multi link pages work”; “make each page long for scrolling also”.
+- [x] Showcase the five user-supplied project links — “a multi link work where to add my projects that have accomplished like https://sharon-style-hub.vercel.app/ https://ticketmaster.com/ https://www.calalaiyabeach-resort.com/ https://www.amanpu.com/resorts/amanpulo/index.html https://david-dibs.vercel.app/”.
+- [x] Add a direct WhatsApp contact route for the supplied number — “and a link to get to me through whatsapp 09064532176”.
+- [x] Keep the presentation neat, professional, and suitable for international work opportunities — “make it look good and professional to distribute out nationwide and internationally for work”.

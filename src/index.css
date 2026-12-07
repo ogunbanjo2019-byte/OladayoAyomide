@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  color: #152137;
+  background: #fafaf6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #fafaf6; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #3159c9; color: #fff; }
+:focus-visible { outline: 3px solid #3159c9; outline-offset: 4px; }
+
+.home-hero {
+  background: linear-gradient(118deg, #f7d9d6 0%, #eeebf6 48%, #d2edf0 100%);
+}
+.home-hero::before, .home-hero::after {
+  content: '';
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+}
+.home-hero::before {
+  width: 19rem;
+  height: 19rem;
+  left: -10rem;
+  bottom: -11rem;
+  background: rgba(255,255,255,.46);
+  filter: blur(2px);
+}
+.home-hero::after {
+  width: 13rem;
+  height: 13rem;
+  right: -7rem;
+  top: -4rem;
+  border: 1px solid rgba(21,33,55,.12);
+}
+
+@layer components {
+  .page-wrap { @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-12; }
+  .eyebrow { @apply inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-coral; }
+  .eyebrow::before { content: ''; @apply h-px w-8 bg-coral; }
+  .section-pad { @apply py-20 sm:py-24 lg:py-32; }
+  .display-title { @apply font-display text-4xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-5xl lg:text-7xl; }
+  .serif-accent { @apply font-serif font-medium italic text-coral; }
+  .body-copy { @apply text-base leading-8 text-muted sm:text-lg; }
+  .button-primary { @apply inline-flex items-center justify-center gap-3 rounded-full bg-ink px-6 py-3.5 text-sm font-semibold text-white transition duration-200 hover:-translate-y-0.5 hover:bg-coral hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coral focus-visible:ring-offset-2; }
+  .button-outline { @apply inline-flex items-center justify-center gap-3 rounded-full border border-ink/20 px-6 py-3.5 text-sm font-semibold text-ink transition duration-200 hover:border-coral hover:text-coral focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coral focus-visible:ring-offset-2; }
+  .section-label { @apply mb-5 flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-muted; }
+  .section-label span { @apply text-coral; }
+  .thin-rule { @apply border-t border-line; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
